@@ -57,7 +57,7 @@ The valve models are fits to the [datasheets](docs/datasheets/README.md) (5–12
 Nothing has been measured on hardware. Check:
 - **Transformers** (stereo build, dual mono: each board has its own output and power transformer):
   - Output, one per board: 4 kΩ plate-to-plate, 40 % UL taps, 8 Ω, 70 W ([spec](docs/output-transformer.md)). Candidate: Toroidy TTG-KT88PP toroid (43 % taps); see the spec for its simulated low-frequency margin.
-  - Power, one per board: toroidal, wound to order (about 200 VA): 230 V 50 Hz primary; HV 330 V rms at full load, 500 mA AC (about 300 mA DC in a winder's capacitor-input rating); heaters 6.3 V / 4.5 A; bias 60 V / 100 mA; electrostatic screen between primary and secondaries; regulation 5 % or better; EN 61558.
+  - Power, one per board: toroidal, wound to order (about 200 VA): 230 V 50 Hz primary; HV 330 V rms at full load, 550 mA AC (about 300 mA DC in a winder's capacitor-input rating; the PSU study gives 525–542 mA rms at 60–70 W); heaters 6.3 V / 4.5 A; bias 60 V / 100 mA; electrostatic screen between primary and secondaries; regulation 5 % or better; EN 61558.
   - Inrush: each primary has its own slow-blow T2A (high I²t). If both transformers share one inlet and switch, the inlet fuse carries both (about T4A, confirm with the winder) and a soft-start (NTC in series with the primary, shorted by a relay after a second or two) is advisable, since two toroids switch on together; never fix blowing fuses with bigger ones.
   - Choke: 5 H / 300 mA, one per board.
 - **Secondary phase:** wire the secondary in phase with the input. If it oscillates, swap the leads.
