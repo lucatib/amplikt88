@@ -60,10 +60,10 @@ Pin 6 must be in phase with pin 1: with the dots as drawn the feedback is negati
 
 | Primary (ohm) | Turns ratio to 8 ohm | Power at 1 % THD (W) | THD at 37 W (%) | Anode swing (V) | Peak between anodes (V) | Peak cathode current (mA) | Average B+ current (mA) |
 |---|---|---|---|---|---|---|---|
-| 3300 | 20.3 | 64 | 0.12 | 95 to 779 | 687 | 396 | 286 |
-| **4000** | **22.4** | **60** | **0.13** | **74 to 802** | **731** | **351** | **260** |
-| 5000 | 25.0 | 54 | 0.19 | 56 to 823 | 770 | 299 | 230 |
-| 6600 | 28.7 | 43 | 0.54 | 47 to 836 | 791 | 237 | 197 |
+| 3300 | 20.3 | 64 | 0.09 | 95 to 779 | 687 | 397 | 286 |
+| **4000** | **22.4** | **61** | **0.10** | **74 to 802** | **731** | **352** | **260** |
+| 5000 | 25.0 | 54 | 0.17 | 57 to 823 | 769 | 300 | 230 |
+| 6600 | 28.7 | 44 | 0.54 | 47 to 836 | 792 | 239 | 197 |
 
 The KT88 model is fitted to the data sheet curves and gives 60 W at 1 % (75 W at 5 %), in line with the data sheet's 70 W at 2 %; the transformer is specified for 70 W. At 3.3 kohm the model gives more power, but the supply would have to deliver 285 mA on average (the mains transformer is rated 300 mA) and the valves work beyond the data sheet's conditions; above 5 kohm power is lost for little gain in distortion.
 
@@ -116,7 +116,7 @@ Per transformer: primary inductance (50 Hz, 10 V and 230 V rms), leakage inducta
 
 ## Other transformers
 
-- **5 kohm, 100 W (Hammond 1650R: 5 kohm centre tapped, 40 % taps, 4-8-16 ohm, 318 mA).** Works without changes: about 64 W in the model, less distortion at normal levels, lower peak current. Rated at 100 W it has margin at 30 Hz.
+- **5 kohm, 100 W (Hammond 1650R: 5 kohm centre tapped, 40 % taps, 4-8-16 ohm, 318 mA).** Works without changes: about 54 W at 1 % in the model (61 W at 4 kohm) and somewhat more distortion at normal levels (0.17 % at 37 W against 0.10 %), in exchange for a lower peak cathode current (300 mA against 352 mA) and 30 mA less average B+ current. Rated at 100 W it has margin at 30 Hz.
 - **4 kohm toroid (Toroidy TTG-KT88PP: 4 kohm, 43 % tap, 12 Hz to 56 kHz, 300 mA according to distributor listings).** The impedance and the tap are right. A toroid typically has several hundred henries of primary inductance and little tolerance for DC unbalance. With 300 H the model gives 44 degrees of phase margin and 17 dB of gain margin at the bottom as drawn (with the 200k grid resistors the coupling corner of C7, C8 is lower than it was). Keep the idle currents matched within 2 or 3 mA.
 - **6.6 kohm.** 50 W in the model. Only worth it for a transformer already on the shelf.
 - **A secondary other than 8 ohm for the feedback.** R9 and C6 are sized for the 8 ohm terminal. From a 4 ohm tap R9 becomes about 82 k, from 16 ohm about 170 k, and C6 scales the other way.
