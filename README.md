@@ -55,11 +55,11 @@ The valve models are fits to the [datasheets](docs/datasheets/README.md) (5–12
 ## Before building
 
 Nothing has been measured on hardware. Check:
-- **Transformers:**
-  - Output: 4 kΩ plate-to-plate, 40 % UL taps, 8 Ω, 70 W ([spec](docs/output-transformer.md)).
-  - Power: toroidal, wound to order (about 200 VA): 230 V 50 Hz primary; HV 330 V rms at full load, 500 mA AC (about 300 mA DC in a winder's capacitor-input rating); heaters 6.3 V / 4.5 A; bias 60 V / 100 mA; electrostatic screen between primary and secondaries; regulation 5 % or better; EN 61558.
-  - Inrush: F1 is a slow-blow T2A (high I²t). If it blows at switch-on, add a soft-start (NTC in series with the primary, shorted by a relay after a second or two) rather than a bigger fuse.
-  - Choke: 5 H / 300 mA.
+- **Transformers** (stereo build: two boards, one shared power transformer):
+  - Output, one per board: 4 kΩ plate-to-plate, 40 % UL taps, 8 Ω, 70 W ([spec](docs/output-transformer.md)). Candidate: Toroidy TTG-KT88PP toroid (43 % taps); see the spec for its simulated low-frequency margin.
+  - Power: one toroid, wound to order (about 400–450 VA), with separate secondaries per board so each board keeps its own rectifiers and ground star. 230 V 50 Hz primary; per board: HV 330 V rms at full load, 500 mA AC (about 300 mA DC in a winder's capacitor-input rating), heaters 6.3 V / 4.5 A, bias 60 V / 100 mA. Electrostatic screen between primary and secondaries; regulation 5 % or better; EN 61558.
+  - Inrush: fuse the shared primary with a slow-blow T3.15A–T4A (high I²t, confirm with the winder) and fit a soft-start (NTC in series with the primary, shorted by a relay after a second or two); a 400 VA toroid needs it.
+  - Choke: 5 H / 300 mA, one per board.
 - **Secondary phase:** wire the secondary in phase with the input. If it oscillates, swap the leads.
 - **Bias:** turn both trimmers to most negative before power-up, then set 60 mA per KT88 (60 mV across the 1 Ω cathode resistors). Stay below 75 mA.
 - **Sensitivity:** 0.16 V rms in gives 37 W. Fit a volume control.
