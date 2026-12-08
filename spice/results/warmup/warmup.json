@@ -1,0 +1,110 @@
+{
+  "nominal": {
+    "LTP_K_max_V": 328.435221,
+    "at_s": 6.022,
+    "LTP_K_end_V": 90.4747656,
+    "time_above_180V_s": 5.255999999999999,
+    "V1_A_max_V": 368.40699,
+    "B_PLUS_max_V": 550.029472,
+    "B_PLUS_end_V": 447.726593,
+    "sink_K_min_V": -81.7542029,
+    "LTP_K_steady_V": 90.47487287016,
+    "V3_K_end_mA": 57.953175699999996
+  },
+  "mains +10 %": {
+    "LTP_K_max_V": 362.196124,
+    "at_s": 6.022,
+    "LTP_K_end_V": 102.356845,
+    "time_above_180V_s": 5.984000000000001,
+    "V1_A_max_V": 405.363671,
+    "B_PLUS_max_V": 605.2517,
+    "B_PLUS_end_V": 490.938791,
+    "sink_K_min_V": -90.0644116,
+    "LTP_K_steady_V": 102.35670677040001,
+    "V3_K_end_mA": 67.63853490000001
+  },
+  "LTP 3 s early": {
+    "LTP_K_max_V": 407.111873,
+    "at_s": 6.0,
+    "LTP_K_end_V": 102.357222,
+    "time_above_180V_s": 10.556000000000001,
+    "V1_A_max_V": 405.358327,
+    "B_PLUS_max_V": 605.2517,
+    "B_PLUS_end_V": 490.907876,
+    "sink_K_min_V": -90.0640567,
+    "LTP_K_steady_V": 102.357208808,
+    "V3_K_end_mA": 67.5965702
+  },
+  "V1 3 s late": {
+    "LTP_K_max_V": 474.371343,
+    "at_s": 9.0,
+    "LTP_K_end_V": 102.356611,
+    "time_above_180V_s": 10.502000000000002,
+    "V1_A_max_V": 473.274271,
+    "B_PLUS_max_V": 605.2517,
+    "B_PLUS_end_V": 490.896823,
+    "sink_K_min_V": -90.089502,
+    "LTP_K_steady_V": 102.3566433384,
+    "V3_K_end_mA": 67.5814018
+  },
+  "LTP 3 s late": {
+    "LTP_K_max_V": 270.219278,
+    "at_s": 9.214,
+    "LTP_K_end_V": 102.356578,
+    "time_above_180V_s": 1.6679999999999993,
+    "V1_A_max_V": 405.363671,
+    "B_PLUS_max_V": 605.2517,
+    "B_PLUS_end_V": 490.923858,
+    "sink_K_min_V": -90.0644116,
+    "LTP_K_steady_V": 102.3564271372,
+    "V3_K_end_mA": 67.619294
+  },
+  "V1 dead (fault)": {
+    "LTP_K_max_V": 522.474963,
+    "at_s": 17.126,
+    "LTP_K_end_V": 491.720589,
+    "time_above_180V_s": 73.998,
+    "V1_A_max_V": 522.17248,
+    "B_PLUS_max_V": 605.2517,
+    "B_PLUS_end_V": 492.133622,
+    "sink_K_min_V": -90.1111753,
+    "LTP_K_steady_V": 491.719317142,
+    "V3_K_end_mA": 66.481486
+  },
+  "fix: HT delay 40 s": {
+    "LTP_K_max_V": 102.357059,
+    "at_s": 79.984,
+    "LTP_K_end_V": 102.356947,
+    "time_above_180V_s": 0.0,
+    "V1_A_max_V": 100.428737,
+    "B_PLUS_max_V": 492.608333,
+    "B_PLUS_end_V": 490.919853,
+    "sink_K_min_V": -90.1009139,
+    "LTP_K_steady_V": 102.356299292,
+    "V3_K_end_mA": 67.63588539999999
+  },
+  "fix: zener 150 V on LTP_K": {
+    "LTP_K_max_V": 150.130219,
+    "at_s": 13.0,
+    "LTP_K_end_V": 102.356767,
+    "time_above_180V_s": 0.0,
+    "V1_A_max_V": 405.364695,
+    "B_PLUS_max_V": 605.252698,
+    "B_PLUS_end_V": 490.917855,
+    "sink_K_min_V": -90.0931393,
+    "LTP_K_steady_V": 102.35658796880001,
+    "V3_K_end_mA": 67.5974745
+  },
+  "fix: zener, V1 dead": {
+    "LTP_K_max_V": 150.189172,
+    "at_s": 18.036,
+    "LTP_K_end_V": 150.177319,
+    "time_above_180V_s": 0.0,
+    "V1_A_max_V": 405.363725,
+    "B_PLUS_max_V": 605.252698,
+    "B_PLUS_end_V": 491.248927,
+    "sink_K_min_V": -90.110268,
+    "LTP_K_steady_V": 150.17731775759998,
+    "V3_K_end_mA": 65.6340631
+  }
+}
