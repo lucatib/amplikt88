@@ -8,6 +8,7 @@ Mono KT88 push-pull power amplifier, ultralinear, class AB, fixed bias. KiCad 10
 
 - **Input:** ECC83 triode, 470k anode load, unbypassed cathode (R4 1.5k) takes the global feedback.
 - **Driver:** ECC83 long-tailed pair, direct coupled to the input stage as in the Mullard 5-10/5-20. The tail is the spare V1 triode as a 2.33 mA current sink fed from BIAS_CCS. Lag R29 15k + C17 180p at V1's anode.
+- **Switch-on clamp:** D7 1N5383B (150 V, 5 W) from the LTP cathodes to ground. Before V1 warms up the pair follows its grid towards B_V1 and the cathodes would reach 330–470 V, against the ECC83's 180 V heater-to-cathode rating ([switch-on study](spice/warmup_study.py)); D7 holds them at 150 V. At idle (91 V) it does not conduct.
 - **Output:** 2x KT88, coupled through C7/C8 0.47 µF 630 V, screens on the transformer's 40 % UL taps, 200k grid resistors, bias trimmers RV1/RV2.
 - **Feedback:** 180k ∥ 12 pF from the speaker terminal to V1's cathode, about 17 dB.
 - **Supply** ([power sheet](docs/schematic/power.svg)): 330 V bridge, C-L-C to 450 V B+, decoupled B_DRV and B_V1, bridge-rectified −65 V bias rail, 6.3 V heaters.
@@ -49,6 +50,7 @@ The valve models are fits to the [datasheets](docs/datasheets/README.md) (5–12
 - **Heaters:** V1 + V2 go to JH2, V3 to JH3, V4 to JH4. Each pair is wired separately to the 6.3 V winding, so DRC lists 4 unconnected heater items by design.
 - **DRC:** no errors. Besides the 4 heater items above, it shows 3 silkscreen warnings where the milled slots cut the outlines of R12, R17 and J4, which the board house trims. One exclusion: R19's courtyard sits 0.37 mm from V3's, against the 4 mm glass rule.
 - **V4 corner:** /G2_V4 runs between V4 pin 5 (G1) and the /OT_A2 track, with 6.3 mm creepage to the grid and 2.5 mm clearance to the anode. R18 sits clear of the bias network so /OT_A2 keeps 8 mm from RV2, R12 and BIAS_B.
+- **D7** stands vertical on the front, beside C8 (which is on the back), between V1 and V4. Its cathode joins /LTP_K at V1 on F.Cu; its anode runs on B.Cu, 2.5 mm wide, up to the ground trunk from J4.
 - **Off-board connections:** TR2 to the output transformer, J4 to the supply, J3 to the speaker, J2 for the input.
 - **Back side:** C7, C8 and C16 (film caps, WIMA MKS 4 630 VDC) sit on the back, away from the KT88 glass. C7 and C8 (0.47 µF, MKS4J034706A) are 9 × 19 × 31.5 mm, C16 (1 µF, MKS4J041006B) 11 × 21 × 31.5 mm, all on a 27.5 mm pitch. C16 lies along the bottom edge between JH3 and R10 (its body comes to about 0.3 mm from the edge on the back): /V2_G2 reaches it from R10 on B.Cu, its ground end joins the star at R19.
 
@@ -63,6 +65,7 @@ Nothing has been measured on hardware. Check:
 - **Secondary phase:** wire the secondary in phase with the input. If it oscillates, swap the leads.
 - **Bias:** turn both trimmers to most negative before power-up, then set 60 mA per KT88 (60 mV across the 1 Ω cathode resistors). Stay below 75 mA.
 - **Sensitivity:** 0.16 V rms in gives 37 W. Fit a volume control.
+- **LTP cathodes at switch-on:** D7 should stay cold. It carries microamps while V1 warms up and about 5.5 mA (0.8 W) if V1 has no emission; once warm the cathodes settle at about 91 V. A hot D7, or 150 V on the cathodes after warm-up, means V1 has no emission.
 
 - **Capacitor voltages:** C7 and C8 carry about 380 V DC at idle (LTP anode 325 V, KT88 grid −56 V) and up to about 590 V at a cold start with high mains, when V2 does not conduct yet and its anodes sit at the unloaded B+. C16 follows the LTP grid, which also rises towards B_V1 before V1 conducts. Use parts rated 630 VDC or more for all three.
 

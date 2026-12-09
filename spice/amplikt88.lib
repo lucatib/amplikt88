@@ -14,6 +14,13 @@
 
 .model DGRID D(IS=1n RS=1 CJO=0.5p TT=1n)
 
+* 1N5383B zener, 150 V 5 W (D7, LTP cathode clamp). Same diode as spice/warmup_study.py.
+* Pins: K A
+.subckt Z1N5383B K A
+DZ A K DZ150
+.model DZ150 D(IS=1n N=1.5 RS=20 BV=150 IBV=1m)
+.ends Z1N5383B
+
 * Koren triode. Pins: A G K
 .subckt TRIODE A G K MU=112.4 EX=1.1 KG1=813 KP=623 KVB=10670 RGI=2k CGK=2.3p CGP=1.7p CPK=0.9p
 RG G GI {RGI}
