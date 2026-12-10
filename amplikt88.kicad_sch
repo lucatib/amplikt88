@@ -12283,16 +12283,22 @@
 		)
 		(uuid "ed405545-140f-48f0-927d-431b9acee637")
 	)
-	(label "LTP_K"
-		(at 215.9 118.11 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 209.55 118.11)
+			(xy 215.9 118.11)
 		)
-		(uuid "8a655a49-6ead-4925-b26d-e4746ad98fb5")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a95f09a-4070-4cf9-bf4f-b3f4bac12e2c")
+	)
+	(junction
+		(at 209.55 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c71ce24f-d1a4-4c8e-9e5e-5150997bb412")
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
