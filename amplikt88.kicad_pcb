@@ -149,9 +149,81 @@
 				)
 			)
 		)
+		(property "Sim.Device" "SUBCKT"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a09a762-fdea-486d-bf52-36195d9c0cc3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Library" "${KIPRJMOD}/spice/amplikt88.lib"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b7e0934-4403-4f62-8c3e-83b29427faa0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Name" "POT_TRIM"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c88f03dd-200c-472c-9903-737de30700eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a659525a-d5aa-41a7-be5a-24919ff8e4a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "R=10k POS=0.5"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d527d781-cece-4e1f-920d-421a8acbb57e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Potentiometer*")
 		(path "/b460bb79-f1e9-4a77-950c-56f99d632331")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -512,9 +584,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eda41fa6-db30-49ef-90be-970172a9be59")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "711495bb-c811-4c2c-93f8-9f029cd50a28")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/a07e1d53-1877-4efa-bff1-4c4c1734298c")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -651,7 +756,7 @@
 				)
 			)
 		)
-		(property "Value" "27k"
+		(property "Value" "15k"
 			(at 5.08 2.37 90)
 			(layer "F.Fab")
 			(uuid "9376a8b7-2e11-43b5-825d-92506669024c")
@@ -696,9 +801,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6666f1ac-b1e3-41a4-9ace-524ff1f3f7a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=27k"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a179eff-6052-49b4-9f18-1e0db2ef1dd5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/e77e567b-0130-4765-a1cc-aa9ee7a9391f")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -880,9 +1018,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "C"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e9f4f43-fef7-4819-a343-d86d38e41220")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "c=1u"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91e3bdd5-4b24-4704-9f07-8e871a298022")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/042b6a18-2fa2-4fcb-8520-af8ab77833cc")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1053,9 +1224,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50120a74-05d1-4110-ab58-fd9fc5dc652a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=220k"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "731a8448-1b3f-407e-a974-7cdaf38620e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/7a77378e-2211-47b4-80db-860da9847c6a")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1240,9 +1444,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/16383b7f-3fbe-4c64-adff-49b10a4149a4")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1475,9 +1686,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9a41c59-2600-4c2c-8dfb-a9ee8f7568eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=470k"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc645ffb-cb4f-4e52-9788-6c73a2bbff0b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/0e6c7ffc-1a6a-4656-9c85-155c7fc21578")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1662,9 +1906,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5417df1-84a9-4c50-a984-39682d8a3b33")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=220k"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5fff1b62-a1fd-4951-a63b-cc929ed54583")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/5035e1dd-3841-4ed0-909a-f609dce58629")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1846,9 +2123,81 @@
 				)
 			)
 		)
+		(property "Sim.Device" "SUBCKT"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21d95da4-0bc0-4bac-92d1-2d64f78b518d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Library" "${KIPRJMOD}/spice/amplikt88.lib"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9059dd2e-94c9-4037-80fc-6ddbcb8aeec9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Name" "POT_TRIM"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4570d1c2-b9dc-4179-991e-cc86f339369c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2 3=3"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0362cf21-c287-44c5-961a-f90b00e26487")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "R=10k POS=0.5"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7711449-fa15-42b1-b474-4d72d14c310e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Potentiometer*")
 		(path "/a46ced5c-c3d1-4777-890c-0cf1bf6a7250")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2103,9 +2452,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5547250b-d258-4968-ad56-fb5f7f123aaa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=100k"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "667ef5a4-c112-435c-92e2-6e933e82f110")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/f49eeb63-44f6-4955-b0fa-530e52260177")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2287,9 +2669,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94e82404-7fb1-48be-a013-881d7e6fa3d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=1"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e1a3962-214a-4fed-aa80-2659021c1bcb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/8f82673b-6e5e-488a-8159-32d6039d020e")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2471,9 +2886,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d422ec6-49c3-4471-b24c-2573ee82913f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=200k"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdbcaea4-b846-4e66-ac34-8324583f7e95")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/c1fd06cf-bb17-41e9-bc9b-83294d651b35")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2594,6 +3042,7 @@
 		)
 	)
 	(footprint "amplikt88_board:Valve_Noval_ECC83"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "445ea602-f941-4fc4-ba61-13d5a234c4e5")
 		(at 122.961553 117.863732 54)
@@ -2641,9 +3090,76 @@
 				)
 			)
 		)
-		(path "/34c455ab-5c16-4ef9-bd61-f6d0e7f4d8cb")
+		(property "Sim.Device" "SUBCKT"
+			(at 0 0 54)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5de05e62-c50e-4a31-9f43-12f50d6758f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Library" "${KIPRJMOD}/spice/amplikt88.lib"
+			(at 0 0 54)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb93e9c8-0e15-4f7a-8f49-370f04358e7c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Name" "ECC83"
+			(at 0 0 54)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9bbce219-6736-43c6-b0b4-a0fe91a3e997")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=A1 2=G1 3=K1 6=A2 7=G2 8=K2"
+			(at 0 0 54)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4944dbec-42e8-417e-819d-3bcb5fb6bbb1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "VALVE*NOVAL*P*")
+		(path "/11338a75-de48-471a-98cc-34f054578d98")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "7" "8" "6")
+			)
+			(unit
+				(name "B")
+				(pins "2" "3" "1")
+			)
+			(unit
+				(name "C")
+				(pins "4" "9" "5")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -2886,9 +3402,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e87d0ca7-792f-408a-a7fc-1cf67cc0e2ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=5k"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "125d9542-fd94-4fcc-8f00-506a719ff417")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/43bd9a41-6c00-4ee7-9bae-7a00290ea164")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3062,9 +3611,71 @@
 				)
 			)
 		)
+		(property "Sim.Device" "SUBCKT"
+			(at 0 0 337.5)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96ce9e48-1fd4-41e3-a391-bca5bf2975e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Library" "${KIPRJMOD}/spice/amplikt88.lib"
+			(at 0 0 337.5)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a34cf6c2-b6c0-4cc0-9a87-3be09d630974")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Name" "KT88"
+			(at 0 0 337.5)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8887386a-74e8-4915-8f4e-e92475226d36")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "3=A 4=G2 5=G1 8=K"
+			(at 0 0 337.5)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed3301c4-68a9-40ce-969b-4cb4a86369b0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b2c3acde-e95b-4362-a047-601aafb2d4d4")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "5" "8" "3" "1" "4")
+			)
+			(unit
+				(name "B")
+				(pins "2" "7")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -3302,9 +3913,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/3398db81-d996-43a3-aa2f-0959bd053c15")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3661,9 +4279,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "711e3e7b-2230-40f3-9bc0-60e58f3de59d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=470"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c477e0d-c030-4286-a999-78fcd16b0288")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/be1cbb7e-4de4-43ed-94d5-d7474d619a27")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3845,9 +4496,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43ce763c-5245-408e-bff7-138eaff7d1bc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=604k"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d7f1a5a-06fd-4830-a504-c581c6088a33")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/6d503c43-2b55-444c-8e4e-931ddd126f51")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4149,9 +4833,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3aa63d5b-8bad-4d14-9f94-213583df4390")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=1.8meg"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df1b0ea4-9b6e-4866-ae4b-64216d258f72")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/75d77381-983c-4d44-b577-ede38d22a655")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4336,9 +5053,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a883bc7b-3c61-4554-b98c-9df80708034f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=100k"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc8e0f73-02f4-4345-8b3e-1cfb5b4efeff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/9bacefac-3050-47f5-aef5-b027fef6dead")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4626,9 +5376,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "C"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0006652-f311-4c9d-b4f8-7d416f3d0382")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "c=1u"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ea6c83c-df5e-4968-9dea-6bedd8af70d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/7824c39d-cba3-4a0e-9a53-46deefd6f66e")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4791,9 +5574,71 @@
 				)
 			)
 		)
+		(property "Sim.Device" "SUBCKT"
+			(at 0 0 337.5)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3200331d-e933-4c6c-92a6-16fb20af513e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Library" "${KIPRJMOD}/spice/amplikt88.lib"
+			(at 0 0 337.5)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "162b7c2a-ab99-4b3a-a46b-7879da8e6443")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Name" "KT88"
+			(at 0 0 337.5)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "009e5074-6777-453a-82eb-460f8fad0a29")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "3=A 4=G2 5=G1 8=K"
+			(at 0 0 337.5)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96ed68f3-680f-4327-9425-4590568e70bb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6294e5c2-29cc-4ad5-abd2-e3e3b7128eba")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "5" "8" "3" "1" "4")
+			)
+			(unit
+				(name "B")
+				(pins "2" "7")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -5031,9 +5876,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9bc8d557-3265-485f-8ac9-c853d558b8d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=15k"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "85137d74-1d6f-481f-aad9-af3ddb975331")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/17f99bb1-16ef-4ad4-84bf-de6243b7eb9d")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5218,9 +6096,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b2beb77-df5e-428c-b96f-61aa3267d03d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=470"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28fff8c0-3117-4642-b192-f55df587aa1e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/64c85e54-e214-4ecc-9e03-3becf908dd96")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5402,9 +6313,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25854d59-49ac-447a-85d6-f2d92c1d801a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=180k"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43cb4269-7d17-4442-b588-6b301f09ddcc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/ee869d89-0244-46d5-acd1-f187c40af0c9")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5571,9 +6515,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/a010cc79-b9fa-4e2c-bcf7-4a24916274de")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -5729,9 +6680,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb2a95e7-f8c4-4f2b-9b4c-0abe5be4b04d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=13k"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "229b00a4-f529-4ed6-8cc6-cc3c4456d9a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/76d2a0fe-6fd2-407b-b24f-b454d17bfd5b")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5916,9 +6900,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c7ce1f1-4b36-4226-a920-6ca85076eb14")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=1k"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94222915-7078-4f83-aa25-f8225273f575")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/1407447b-3a8d-4b92-a980-157690649503")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6103,9 +7120,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d61e0913-dda8-475e-913e-256e1312abef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=470k"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e320545f-d3de-46c4-9f7a-932706f2fc00")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/78d1f5a7-022d-4b58-936b-6f35e5fea66d")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6290,9 +7340,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5640a16c-00d7-4a80-bd28-bef3da2b70e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=200k"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba3e3bef-f3aa-49f1-bd65-235ba0e0ff46")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/6a54de6f-9417-47cc-ab82-5a5b90ea6f57")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6521,11 +7604,11 @@
 	(footprint "Diode_THT:D_5W_P12.70mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "cb855707-0cfb-4001-91ec-57df34e0d000")
-		(at 179 113.95 90)
+		(at 173.65 117.5)
 		(descr "Diode, 5W series, Axial, Horizontal, pin pitch=12.7mm, length*diameter=8.9*3.7mm^2, http://www.diodes.com/_files/packages/8686949.gif")
 		(tags "Diode 5W series Axial Horizontal pin pitch 12.7mm  length 8.9mm diameter 3.7mm")
 		(property "Reference" "D7"
-			(at 6.35 -2.97 90)
+			(at 6.35 -2.97 0)
 			(layer "F.SilkS")
 			(uuid "7d29adbf-90b5-4c95-9905-24e625a98ac4")
 			(effects
@@ -6536,7 +7619,7 @@
 			)
 		)
 		(property "Value" "1N5383B"
-			(at 6.35 2.97 90)
+			(at 6.35 2.97 0)
 			(layer "F.Fab")
 			(uuid "dbebc703-efc2-47e2-9cba-e13e16f856e7")
 			(effects
@@ -6547,7 +7630,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e35f8941-9ab0-430a-8d2d-ac02b54c9edf")
@@ -6558,7 +7641,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8c6635e9-f5c7-481b-adfe-8949b377b58d")
@@ -6569,7 +7652,7 @@
 			)
 		)
 		(property "KiLib_Generator" "diode/THT"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "614f55c5-0432-4ccc-9f43-849e68ebcec7")
@@ -6580,30 +7663,92 @@
 				)
 			)
 		)
+		(property "Sim.Device" "SUBCKT"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21557419-2493-4fe7-ac30-2c95c01105d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "067fbe58-f996-48f4-aae0-9c20170829cb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8c027082-51ae-42ac-be14-a464ce61f375")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Library" "${KIPRJMOD}/spice/amplikt88.lib"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6ba4456-47b1-48b7-a3d4-40d064d6a479")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Name" "Z1N5383B"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c55fcb29-4fb7-443d-82bb-ab40bf9bea16")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/aa4a1744-d919-469a-83a3-3f5f5c5d2c2d")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.355 -1.97)
-			(end 3.355 1.97)
+			(start 1.64 0)
+			(end 1.78 0)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "d95b0d0a-5d3f-4a4e-a2b7-efa0a97b6e38")
-		)
-		(fp_line
-			(start 3.235 -1.97)
-			(end 3.235 1.97)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a2fa7067-c941-4d66-b471-5a261793765e")
+			(uuid "fb8dca99-3c9d-404a-8d6a-42bf40ab936f")
 		)
 		(fp_line
 			(start 3.115 -1.97)
@@ -6616,6 +7761,26 @@
 			(uuid "8728263c-e52e-45bd-ba79-e12af4dc162f")
 		)
 		(fp_line
+			(start 3.235 -1.97)
+			(end 3.235 1.97)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a2fa7067-c941-4d66-b471-5a261793765e")
+		)
+		(fp_line
+			(start 3.355 -1.97)
+			(end 3.355 1.97)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d95b0d0a-5d3f-4a4e-a2b7-efa0a97b6e38")
+		)
+		(fp_line
 			(start 11.06 0)
 			(end 10.92 0)
 			(stroke
@@ -6625,19 +7790,10 @@
 			(layer "F.SilkS")
 			(uuid "1d6f4245-91c8-4044-b828-dfaf51790dc1")
 		)
-		(fp_line
-			(start 1.64 0)
-			(end 1.78 0)
-			(stroke
-				(width 0.12)
-				(type solid)
+		(fp_poly
+			(pts
+				(xy 10.92 -1.969999) (xy 10.92 1.969999) (xy 1.78 1.969999) (xy 1.78 -1.969999)
 			)
-			(layer "F.SilkS")
-			(uuid "fb8dca99-3c9d-404a-8d6a-42bf40ab936f")
-		)
-		(fp_rect
-			(start 1.78 -1.97)
-			(end 10.92 1.97)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -6646,9 +7802,10 @@
 			(layer "F.SilkS")
 			(uuid "222ffae5-311e-41b6-8f94-0ea21e630fbd")
 		)
-		(fp_rect
-			(start -1.65 -2.1)
-			(end 14.35 2.1)
+		(fp_poly
+			(pts
+				(xy 14.35 -2.1) (xy 14.35 2.1) (xy -1.65 2.1) (xy -1.65 -2.1)
+			)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -6658,24 +7815,14 @@
 			(uuid "ab631ba7-ba63-4dc8-aba1-62a268dcc0f0")
 		)
 		(fp_line
-			(start 3.335 -1.85)
-			(end 3.335 1.85)
+			(start 0 0)
+			(end 1.9 0)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "230eaa69-854f-4178-88ac-cb5f60fc0543")
-		)
-		(fp_line
-			(start 3.235 -1.85)
-			(end 3.235 1.85)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "daccf974-7fab-4fd7-8f73-1b0b4fcd7ee8")
+			(uuid "4a6a7016-ce93-4fc5-a532-227f22a77c6b")
 		)
 		(fp_line
 			(start 3.135 -1.85)
@@ -6688,6 +7835,26 @@
 			(uuid "45781741-ec5c-4260-9cb0-27beddc362e7")
 		)
 		(fp_line
+			(start 3.235 -1.85)
+			(end 3.235 1.85)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "daccf974-7fab-4fd7-8f73-1b0b4fcd7ee8")
+		)
+		(fp_line
+			(start 3.335001 -1.85)
+			(end 3.335001 1.85)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "230eaa69-854f-4178-88ac-cb5f60fc0543")
+		)
+		(fp_line
 			(start 12.7 0)
 			(end 10.8 0)
 			(stroke
@@ -6697,19 +7864,10 @@
 			(layer "F.Fab")
 			(uuid "5b9ad80c-c740-4fba-90c7-56082448b7d9")
 		)
-		(fp_line
-			(start 0 0)
-			(end 1.9 0)
-			(stroke
-				(width 0.1)
-				(type solid)
+		(fp_poly
+			(pts
+				(xy 10.8 -1.85) (xy 10.8 1.85) (xy 1.899999 1.85) (xy 1.899999 -1.85)
 			)
-			(layer "F.Fab")
-			(uuid "4a6a7016-ce93-4fc5-a532-227f22a77c6b")
-		)
-		(fp_rect
-			(start 1.9 -1.85)
-			(end 10.8 1.85)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -6719,7 +7877,7 @@
 			(uuid "97a48ea1-b0f4-4efc-84fc-e29b29491e48")
 		)
 		(fp_text user "K"
-			(at 0 -2.4 90)
+			(at 0 -2.4 0)
 			(layer "F.SilkS")
 			(uuid "fa18c8e5-b388-4b7f-ad36-420fcd39dbf3")
 			(effects
@@ -6730,7 +7888,7 @@
 			)
 		)
 		(fp_text user "K"
-			(at 0 -2.4 90)
+			(at 0 -2.4 0)
 			(layer "F.Fab")
 			(uuid "6806e913-cb2d-4a96-a66c-ae4c18e69b1a")
 			(effects
@@ -6741,7 +7899,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 7.0175 0 90)
+			(at 7.0175 0 0)
 			(layer "F.Fab")
 			(uuid "fba0a130-66f4-45d6-b053-c8a4c391935b")
 			(effects
@@ -6752,7 +7910,7 @@
 			)
 		)
 		(pad "1" thru_hole roundrect
-			(at 0 0 90)
+			(at 0 0)
 			(size 2.8 2.8)
 			(drill 1.4)
 			(layers "*.Cu" "*.Mask")
@@ -6764,7 +7922,7 @@
 			(uuid "0f754a57-d1a9-46d6-b88a-d177f290c9ea")
 		)
 		(pad "2" thru_hole circle
-			(at 12.7 0 90)
+			(at 12.7 0)
 			(size 2.8 2.8)
 			(drill 1.4)
 			(layers "*.Cu" "*.Mask")
@@ -6849,9 +8007,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3fdc9659-a177-487d-a7b4-70a107f4bca2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=5k"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "231e3113-381a-4b34-aa85-8c6e0dfe2263")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/a46a282c-d3e0-4eef-a032-29c93b8ab858")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7080,7 +8271,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "d22372cd-4af7-4e1d-9099-1c963a031ff7")
-		(at 168.16 132.5 180)
+		(at 169.58 131.75 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R1"
@@ -7139,9 +8330,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "128f669b-895d-4f48-9a67-175da74b3aea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=1k"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39771165-91fc-4c52-8b0d-f4f1ce58ed9e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/c2b4f685-fa6d-4e32-867c-ad5e8b1295c5")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7221,7 +8445,7 @@
 			(uuid "f8072d85-096e-4731-9e9a-4f785f299e5e")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 7.829999 0.25 0)
+			(at 7.16 0.5 0)
 			(layer "F.Fab")
 			(uuid "7c2ed28c-6a33-478b-8529-e3b802883317")
 			(effects
@@ -7326,9 +8550,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "C"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d30ddcf-86f2-48ab-944f-4a8ffffaf55d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "c=100n"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20ec8b50-fffc-4d73-9318-6e3a1186ea23")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/715173e2-236b-41b6-bc74-b899e6671f75")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7616,9 +8873,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87806db7-b2ba-4f55-965c-3f632d9a7518")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=392k"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd72a428-527d-4dda-89c9-abd1d0e6c5a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/d61da0e4-647f-4571-8a91-40d713a1d58a")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7742,15 +9032,16 @@
 		)
 	)
 	(footprint "amplikt88_board:Valve_Noval_ECC83"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "e72c751a-382b-4535-929b-9fa9342b1b07")
-		(at 158 116.5 -126)
+		(at 158 117.863732 -126)
 		(descr "Noval (B9A) PCB socket, tabs on a 17.4 mm circle, with an ECC83 RFT; courtyard = glass, 21.5 mm")
 		(tags "valve tube noval B9A ECC83 12AX7 socket")
 		(property "Reference" "V1"
 			(at -12.399999 0 54)
 			(layer "F.SilkS")
-			(uuid "73090734-2a91-44fd-9cf9-7121a12d2b70")
+			(uuid "6a540ec5-4112-4bb2-908c-d00c83ec1c3e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7760,7 +9051,7 @@
 		(property "Value" "ECC83"
 			(at 0 12.999999 54)
 			(layer "F.Fab")
-			(uuid "e9b2133b-dab0-4bcc-900f-256d089f5577")
+			(uuid "2387ca19-5640-46aa-ba76-fab477e66564")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7771,7 +9062,7 @@
 			(at 0 0 54)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6e318125-5e55-4ed1-931d-faf3ab15b5b3")
+			(uuid "575019f6-7061-45fa-ae8f-9c6d13c4dea1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7782,16 +9073,83 @@
 			(at 0 0 54)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e376926d-9a54-45d7-8ce5-b08ac6e37046")
+			(uuid "96609529-6d85-4abf-bb4b-6ac536fe61a5")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(property "Sim.Device" "SUBCKT"
+			(at 0 0 234)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc25469c-e567-4d63-ae13-a5a8427e0990")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Library" "${KIPRJMOD}/spice/amplikt88.lib"
+			(at 0 0 234)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45f8546a-3302-43cf-99e0-427debca4da3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Name" "ECC83"
+			(at 0 0 234)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9dc6ae21-ec9e-449e-84c1-24b6e074d3c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=A1 2=G1 3=K1 6=A2 7=G2 8=K2"
+			(at 0 0 234)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "346de993-a4d5-4b19-b32f-3bfcd9eafa16")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "VALVE*NOVAL*P*")
 		(path "/b7310c64-aae5-406d-b7ac-561852e393f6")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "7" "8" "6")
+			)
+			(unit
+				(name "B")
+				(pins "2" "3" "1")
+			)
+			(unit
+				(name "C")
+				(pins "4" "9" "5")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -8019,9 +9377,80 @@
 				)
 			)
 		)
+		(property "Sim.Device" "SUBCKT"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "daf9b7aa-d568-4fac-a629-d9d1055fe5fe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Library" "${KIPRJMOD}/spice/amplikt88.lib"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64e46861-27ef-417b-b8a0-42d3f77d59fc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Name" "OT_PP_UL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dbf80433-8c2e-4f85-b888-6a250216d0e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=A1 2=UL1 3=CT 4=UL2 5=A2 6=SHI 7=SLO"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed0839cd-4e8c-4616-8226-3cc12a32cef6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "LH=10 RATIO=22.4"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "764b3926-7fc2-42cc-9aed-f249a94d5afc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b7e81144-6ddc-4dfe-bf1f-9564e645cbb4")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -8241,7 +9670,7 @@
 				)
 			)
 		)
-		(property "Value" "27k"
+		(property "Value" "15k"
 			(at 5.08 2.37 90)
 			(layer "F.Fab")
 			(uuid "6a789791-aa7f-4ff9-8b37-be4de7c5aea9")
@@ -8286,9 +9715,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "474f5db8-6eab-4723-a920-622cf8a8cfb8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=27k"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c80da1c-5033-4d9a-ae92-fcec650eeb82")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/8797a8a5-1d97-4187-921d-96ba935d8b7c")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8470,9 +9932,42 @@
 				)
 			)
 		)
+		(property "Sim.Device" "R"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e46efcfc-6201-47fe-ae7a-03b0a1848474")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Sim.Params" "r=1.5k"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e223dda-5ede-4ef2-bc89-ad6104e4fed2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/d664c894-52e1-4ec6-bb29-8fea1a80b9af")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8885,9 +10380,44 @@
 				(justify mirror)
 			)
 		)
+		(property "Sim.Device" "C"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "03f61f62-939a-4ee0-8d4c-ecccf7071068")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Sim.Params" "c=0.47u"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a95fab5f-4ffe-496a-b181-268ba0746b21")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/7685ce47-7095-4790-9d9f-39176b348e1d")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9064,9 +10594,44 @@
 				(justify mirror)
 			)
 		)
+		(property "Sim.Device" "C"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f66fb573-7319-4974-9f3f-9cd793456675")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Sim.Params" "c=180p"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "919f208b-7631-4b43-a58e-3ddf33a77d4f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/49f8f044-287e-4455-bc83-5aa4e0a81abf")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9265,9 +10830,44 @@
 				(justify mirror)
 			)
 		)
+		(property "Sim.Device" "C"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1ad76c20-bc4a-4c2d-a6d6-8207a947bf38")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Sim.Params" "c=10u"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4b88d8fb-6a0f-4a1d-8f0b-6a6e4fd0065d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "CP_*")
 		(path "/eb2b05d6-edc7-4549-a695-57c27bf18568")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10796,9 +12396,44 @@
 				(justify mirror)
 			)
 		)
+		(property "Sim.Device" "C"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ec49aadd-777a-40c7-8524-1b0d3095a600")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Sim.Params" "c=1u"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0b732acf-cf09-4096-b391-8a57d906822f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/8e7ff117-ca79-4583-a336-26db8620a046")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10975,9 +12610,44 @@
 				(justify mirror)
 			)
 		)
+		(property "Sim.Device" "C"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2d181541-06bc-41c4-ab05-08f07830a8ad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Sim.Params" "c=0.47u"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7f49ea00-acac-448d-956f-36676b6e9b32")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/f67c618a-5929-4ef3-a5c9-365a1747871d")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11154,9 +12824,44 @@
 				(justify mirror)
 			)
 		)
+		(property "Sim.Device" "C"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fe18de7e-3c5d-4caa-afca-acb3f9470ba8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Sim.Params" "c=12p"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "86c13a6b-c38f-4bbd-a050-7ebe8f987ff4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/b885e3d3-bd46-475f-9295-37375168168a")
 		(sheetname "/")
 		(sheetfile "amplikt88.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11658,36 +13363,12 @@
 		(uuid "0c449a48-2388-4747-87f8-c314e5179ba7")
 	)
 	(segment
-		(start 199 117.5)
-		(end 196.45 114.95)
+		(start 186.35 117.5)
+		(end 220.93892 117.5)
 		(width 2.5)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "11b4d4b7-bd6b-40fc-b2df-5419c7e1daa3")
-	)
-	(segment
-		(start 193.26 130.25)
-		(end 193.26 119.24)
-		(width 2.5)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "13348f65-703f-47cb-aad1-db386d22f587")
-	)
-	(segment
-		(start 193.26 119.24)
-		(end 196.45 116.05)
-		(width 2.5)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "21bb73c8-2abc-4625-b462-9f7ce8c7deeb")
-	)
-	(segment
-		(start 179 86.75)
-		(end 181 84.75)
-		(width 2.5)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "231a4191-01ea-4c03-8b40-f1279ed503a7")
+		(uuid "16f9d2a4-a7e5-446a-8d66-08fb15df4000")
 	)
 	(segment
 		(start 94.24 68.99)
@@ -11704,14 +13385,6 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "27942ec6-5a1a-4463-a764-194df24e2bc0")
-	)
-	(segment
-		(start 226.501845 111.937075)
-		(end 220.93892 117.5)
-		(width 2.5)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "28534553-2c8a-436c-9a06-1aa39739d524")
 	)
 	(segment
 		(start 65.5 63.75)
@@ -11786,14 +13459,6 @@
 		(uuid "43bf3cef-136b-4471-b7bd-d67038051d48")
 	)
 	(segment
-		(start 179 101.25)
-		(end 179 86.75)
-		(width 2.5)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "43d5b140-4cdc-4fa1-9d5b-9673024968b4")
-	)
-	(segment
 		(start 170 75.7025)
 		(end 170 70.75)
 		(width 2.5)
@@ -11834,12 +13499,28 @@
 		(uuid "53ee5354-4762-41b6-8f06-4072993f78e9")
 	)
 	(segment
+		(start 193.26 122.49)
+		(end 196.45 119.3)
+		(width 2.5)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "56497c9a-9aba-43eb-a909-3540618fe73f")
+	)
+	(segment
 		(start 157.1625 83.185)
 		(end 160.02 83.185)
 		(width 2.5)
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "5e3ee17b-8093-4f5b-8627-54a31ef92311")
+	)
+	(segment
+		(start 220.93892 117.5)
+		(end 226.501845 111.937075)
+		(width 2.5)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "679fa359-c054-4086-b89b-1af37b61e296")
 	)
 	(segment
 		(start 138.25 79)
@@ -11880,6 +13561,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "737397a6-a0ad-45fe-bc76-62e11989631e")
+	)
+	(segment
+		(start 196.45 119.3)
+		(end 196.45 114.95)
+		(width 2.5)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "760140d0-ae11-4835-84d2-dd362393076b")
 	)
 	(segment
 		(start 196.45 99.55)
@@ -12026,12 +13715,12 @@
 		(uuid "b5a779ba-1fd9-4f06-b08f-8c787edccb32")
 	)
 	(segment
-		(start 220.93892 117.5)
-		(end 199 117.5)
+		(start 193.26 130.25)
+		(end 193.26 122.49)
 		(width 2.5)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "bbca9ef2-8c08-423c-af5e-97a8fe5e99e6")
+		(uuid "b7ed61cd-0630-497d-af98-100971b4c8cc")
 	)
 	(segment
 		(start 95.25 92.25)
@@ -12080,14 +13769,6 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "de39f226-253a-48fd-8fe2-45775410c4be")
-	)
-	(segment
-		(start 196.45 116.05)
-		(end 196.45 114.95)
-		(width 2.5)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "de59b6b9-b2a4-4fcb-b657-eae88fb39116")
 	)
 	(segment
 		(start 156.845 83.185)
@@ -12290,20 +13971,20 @@
 		(uuid "097b739d-f10e-42aa-923d-6b1ba19fd960")
 	)
 	(segment
-		(start 144.25 99.83)
-		(end 144.46 100.04)
-		(width 1)
-		(layer "F.Cu")
-		(net "/V1_A")
-		(uuid "0ce2afc3-f829-4786-b45e-f5b8e438403f")
-	)
-	(segment
 		(start 129 90.42)
 		(end 128.905 90.17)
 		(width 1)
 		(layer "F.Cu")
 		(net "/V1_A")
 		(uuid "2e3e635a-1f59-4754-b6fc-6abef3365cc8")
+	)
+	(segment
+		(start 144.25 99.83)
+		(end 144.46 100.04)
+		(width 1)
+		(layer "F.Cu")
+		(net "/V1_A")
+		(uuid "5137c858-4617-4be0-9809-b381dc3a8b65")
 	)
 	(segment
 		(start 129.22 90.49)
@@ -12338,6 +14019,14 @@
 		(uuid "abeabee6-0ef7-47eb-9219-97309388e3bd")
 	)
 	(segment
+		(start 144.46 113.023731)
+		(end 149.300002 117.863733)
+		(width 1)
+		(layer "F.Cu")
+		(net "/V1_A")
+		(uuid "c13df456-5c5a-4ab0-b689-fa65935c992e")
+	)
+	(segment
 		(start 129 90.42)
 		(end 129.2225 90.4875)
 		(width 1)
@@ -12346,20 +14035,12 @@
 		(uuid "c49928ec-b68a-4041-b777-90e83bd109ba")
 	)
 	(segment
-		(start 144.46 111.44)
-		(end 149.22 116.2)
-		(width 1)
-		(layer "F.Cu")
-		(net "/V1_A")
-		(uuid "cdeda1ab-069f-4ac4-b1af-9941ab454f4a")
-	)
-	(segment
 		(start 144.46 100.04)
-		(end 144.46 111.44)
+		(end 144.46 113.023731)
 		(width 1)
 		(layer "F.Cu")
 		(net "/V1_A")
-		(uuid "fd23e578-251c-4646-8411-4144140458ca")
+		(uuid "c98c4c65-0e92-4f31-a0e9-d234b3596a34")
 	)
 	(segment
 		(start 62.58 56.25)
@@ -12826,44 +14507,20 @@
 		(uuid "e1e48e6d-52d4-4425-aa1f-d9c61369c8a5")
 	)
 	(segment
-		(start 147.955 127.3175)
-		(end 154.2 133.562499)
+		(start 166.813729 117.75)
+		(end 173.75 117.75)
 		(width 1)
 		(layer "F.Cu")
 		(net "/LTP_K")
-		(uuid "01e224f5-d275-42d8-97e9-1c47d77967bb")
+		(uuid "03d33388-4fe0-4206-b349-857d5349570c")
 	)
 	(segment
-		(start 163 135)
-		(end 163 131.8675)
-		(width 1)
-		(layer "F.Cu")
-		(net "/LTP_K")
-		(uuid "120440ae-81eb-4eb8-9992-875005cd0b86")
-	)
-	(segment
-		(start 128.905 121.6025)
+		(start 147.696234 127.3175)
 		(end 134.62 127.3175)
 		(width 1)
 		(layer "F.Cu")
 		(net "/LTP_K")
-		(uuid "1e11ee48-77fc-48dd-ab8b-7b1498ff6cf8")
-	)
-	(segment
-		(start 169.8625 119.38)
-		(end 167.005 116.5225)
-		(width 1)
-		(layer "F.Cu")
-		(net "/LTP_K")
-		(uuid "25ebaeb3-5cbe-46c1-a62c-2fac7988626e")
-	)
-	(segment
-		(start 154.2 133.562499)
-		(end 154.2 134.074012)
-		(width 1)
-		(layer "F.Cu")
-		(net "/LTP_K")
-		(uuid "27db4b7f-d0d3-4339-8cfd-20b240d5eef8")
+		(uuid "0ac0556a-70fa-40cf-a1d9-92a1c7a0f318")
 	)
 	(segment
 		(start 120.423106 125.987922)
@@ -12874,12 +14531,20 @@
 		(uuid "29b64fc3-9994-4814-ba46-397541ba1306")
 	)
 	(segment
-		(start 154.2 134.074012)
-		(end 156.425988 136.3)
+		(start 166.699998 117.863731)
+		(end 166.813729 117.75)
 		(width 1)
 		(layer "F.Cu")
 		(net "/LTP_K")
-		(uuid "3df8328b-0624-4120-a474-5d875dd0e92d")
+		(uuid "2c5bbf65-bf73-4806-9a9f-980ed2edf336")
+	)
+	(segment
+		(start 173.75 117.75)
+		(end 173.75 121.1175)
+		(width 1)
+		(layer "F.Cu")
+		(net "/LTP_K")
+		(uuid "32dd6b93-2aaf-444a-939d-27388598b5f0")
 	)
 	(segment
 		(start 120.423106 116.431894)
@@ -12890,68 +14555,52 @@
 		(uuid "477a4a8d-6389-4d74-aac8-c7051d3c7ea3")
 	)
 	(segment
-		(start 156.425988 136.3)
+		(start 128.905 121.6025)
+		(end 120.65 121.6025)
+		(width 1)
+		(layer "F.Cu")
+		(net "/LTP_K")
+		(uuid "520f4d24-2479-4d5b-a7ae-6634ec4fd366")
+	)
+	(segment
+		(start 164.5 130.3675)
+		(end 164.5 133.5)
+		(width 1)
+		(layer "F.Cu")
+		(net "/LTP_K")
+		(uuid "5c8742f8-8e25-42c6-946f-0b56315b9fa5")
+	)
+	(segment
+		(start 156.678734 136.3)
+		(end 147.696234 127.3175)
+		(width 1)
+		(layer "F.Cu")
+		(net "/LTP_K")
+		(uuid "6818c3d3-6f07-4f1d-9baf-ab71d0cefca7")
+	)
+	(segment
+		(start 161.7 136.3)
+		(end 156.678734 136.3)
+		(width 1)
+		(layer "F.Cu")
+		(net "/LTP_K")
+		(uuid "8b6c6b3c-6f7f-4ad2-a0dd-ed615a121246")
+	)
+	(segment
+		(start 164.5 133.5)
 		(end 161.7 136.3)
 		(width 1)
 		(layer "F.Cu")
 		(net "/LTP_K")
-		(uuid "4b35e9a7-9166-4a6c-b25c-fc65391af8d7")
+		(uuid "a28367e9-f34d-46a2-b190-5522ed690ad3")
 	)
 	(segment
-		(start 120.65 121.6025)
+		(start 134.62 127.3175)
 		(end 128.905 121.6025)
 		(width 1)
 		(layer "F.Cu")
 		(net "/LTP_K")
-		(uuid "73cec23b-ddde-41bc-ac72-e251c66c6501")
-	)
-	(segment
-		(start 134.62 127.3175)
-		(end 147.955 127.3175)
-		(width 1)
-		(layer "F.Cu")
-		(net "/LTP_K")
-		(uuid "7a000684-a312-4127-90a0-ad082e8ea30e")
-	)
-	(segment
-		(start 169.8625 123.19)
-		(end 169.8625 119.38)
-		(width 1)
-		(layer "F.Cu")
-		(net "/LTP_K")
-		(uuid "7ecb62f2-bd3a-4947-add4-63a966865034")
-	)
-	(segment
-		(start 179 113.95)
-		(end 169.86 123.09)
-		(width 1)
-		(layer "F.Cu")
-		(net "/LTP_K")
-		(uuid "a035f9d2-9971-48a0-8883-6a009b4d2686")
-	)
-	(segment
-		(start 167.3225 127.545)
-		(end 167.3225 125.73)
-		(width 1)
-		(layer "F.Cu")
-		(net "/LTP_K")
-		(uuid "a7836f14-435c-4c59-a964-9d1e1f4c6a77")
-	)
-	(segment
-		(start 167.005 116.5225)
-		(end 166.699998 116.499999)
-		(width 1)
-		(layer "F.Cu")
-		(net "/LTP_K")
-		(uuid "b5882e03-46e7-4567-93d9-6a587e474d4e")
-	)
-	(segment
-		(start 167.3225 125.73)
-		(end 169.8625 123.19)
-		(width 1)
-		(layer "F.Cu")
-		(net "/LTP_K")
-		(uuid "c087017b-a8ac-4d79-bebf-f8ff77a80ebb")
+		(uuid "a4e3eaa6-63a4-4f36-abd1-08ac2ce079f6")
 	)
 	(segment
 		(start 125.650001 109.589541)
@@ -12970,20 +14619,12 @@
 		(uuid "cfdc34e8-6a4a-42f4-a645-8e78acb52ca4")
 	)
 	(segment
-		(start 163 131.8675)
-		(end 167.3225 127.545)
+		(start 173.75 121.1175)
+		(end 164.5 130.3675)
 		(width 1)
 		(layer "F.Cu")
 		(net "/LTP_K")
-		(uuid "d3103504-3031-40b5-9815-ea3dc568005d")
-	)
-	(segment
-		(start 161.7 136.3)
-		(end 163 135)
-		(width 1)
-		(layer "F.Cu")
-		(net "/LTP_K")
-		(uuid "e871117c-8a4c-4880-a063-dbcfa98e52d9")
+		(uuid "f7bf49f9-3f0f-464f-bb3d-a960825ca15c")
 	)
 	(segment
 		(start 115.923105 112.75)
@@ -12994,12 +14635,12 @@
 		(uuid "0531e19c-2665-4298-9406-66a6103b0168")
 	)
 	(segment
-		(start 164.771269 121.613731)
-		(end 165.038447 121.613731)
+		(start 165.022537 122.977463)
+		(end 165.038447 122.977463)
 		(width 2)
 		(layer "F.Cu")
 		(net "HEATER_A")
-		(uuid "13f1634e-23b2-46ef-a4b9-29f514f0d8bb")
+		(uuid "084cebeb-0d14-40d9-ae0a-6ea467f80bab")
 	)
 	(segment
 		(start 100.965 129.54)
@@ -13007,7 +14648,7 @@
 		(width 2)
 		(layer "F.Cu")
 		(net "HEATER_A")
-		(uuid "29d6ff19-a3e2-41d8-97c0-bcba1c5acb59")
+		(uuid "17651961-a3e0-4fd4-8b50-0f6deca9d0a3")
 	)
 	(segment
 		(start 63 132.25)
@@ -13018,6 +14659,14 @@
 		(uuid "2b8779b0-238f-477b-8c87-d5236d5883bd")
 	)
 	(segment
+		(start 132.3975 135.5725)
+		(end 135.5725 132.3975)
+		(width 2)
+		(layer "F.Cu")
+		(net "HEATER_A")
+		(uuid "334d0e7c-d128-43c7-a406-72ab759dbba4")
+	)
+	(segment
 		(start 119.410459 109.589541)
 		(end 120.273105 109.589541)
 		(width 2)
@@ -13026,36 +14675,12 @@
 		(uuid "47955473-dd54-4eb7-8ff3-fbe194c8883d")
 	)
 	(segment
-		(start 101 125)
-		(end 100.965 125.035)
+		(start 135.5725 132.3975)
+		(end 135.75 132.25)
 		(width 2)
 		(layer "F.Cu")
 		(net "HEATER_A")
-		(uuid "4ce73143-9047-4af1-b074-88f978d2d93f")
-	)
-	(segment
-		(start 134.3025 132.3975)
-		(end 135.5725 132.3975)
-		(width 2)
-		(layer "F.Cu")
-		(net "HEATER_A")
-		(uuid "5b9dce65-246a-46f4-8b5c-5cd495b30f9d")
-	)
-	(segment
-		(start 160.688448 124.774188)
-		(end 161.610812 124.774188)
-		(width 2)
-		(layer "F.Cu")
-		(net "HEATER_A")
-		(uuid "68794541-a509-443c-9812-b2be04b4a6b8")
-	)
-	(segment
-		(start 131.1275 135.5725)
-		(end 134.3025 132.3975)
-		(width 2)
-		(layer "F.Cu")
-		(net "HEATER_A")
-		(uuid "730cd03a-7926-4ed1-a84d-9c06f66bf438")
+		(uuid "601a5ede-080b-41bb-9668-e9999a34ff78")
 	)
 	(segment
 		(start 238 131.25)
@@ -13064,14 +14689,6 @@
 		(layer "F.Cu")
 		(net "HEATER_A")
 		(uuid "86258e8d-04f0-4ed1-899a-ab2996ffb300")
-	)
-	(segment
-		(start 135.5725 132.3975)
-		(end 135.75 132.25)
-		(width 2)
-		(layer "F.Cu")
-		(net "HEATER_A")
-		(uuid "8c12f585-2ffa-4784-b63f-b72ea6a44125")
 	)
 	(segment
 		(start 238 109.742969)
@@ -13098,12 +14715,44 @@
 		(uuid "b0a8cca7-9825-4983-bd15-8f617ca7bf2f")
 	)
 	(segment
+		(start 106.9975 135.5725)
+		(end 132.3975 135.5725)
+		(width 2)
+		(layer "F.Cu")
+		(net "HEATER_A")
+		(uuid "b7170ee5-df04-4b8a-8caa-f9210d7365b3")
+	)
+	(segment
+		(start 101 123.656854)
+		(end 101 125)
+		(width 2)
+		(layer "F.Cu")
+		(net "HEATER_A")
+		(uuid "bc115390-ac1a-4f42-b8b1-0bc054e7d291")
+	)
+	(segment
 		(start 59 114.5)
 		(end 59 110.290349)
 		(width 2)
 		(layer "F.Cu")
 		(net "HEATER_A")
 		(uuid "c1e08ead-2cc5-4259-a500-7e6f42c31303")
+	)
+	(segment
+		(start 100.965 125.035)
+		(end 100.965 129.54)
+		(width 2)
+		(layer "F.Cu")
+		(net "HEATER_A")
+		(uuid "c599ef7f-75d4-403e-8dbc-26bd28d4a929")
+	)
+	(segment
+		(start 160.688448 126.13792)
+		(end 161.86208 126.13792)
+		(width 2)
+		(layer "F.Cu")
+		(net "HEATER_A")
+		(uuid "c8a3b5f8-85b9-433b-8021-98b4b9ec13d4")
 	)
 	(segment
 		(start 63 118.5)
@@ -13114,36 +14763,12 @@
 		(uuid "d06b5816-5cfc-46c4-80bc-33a1ff2d1c47")
 	)
 	(segment
-		(start 101 123.656854)
-		(end 101 125)
-		(width 2)
-		(layer "F.Cu")
-		(net "HEATER_A")
-		(uuid "d3421797-c00d-463f-9174-dc82677f640e")
-	)
-	(segment
-		(start 161.610812 124.774188)
-		(end 164.771269 121.613731)
-		(width 2)
-		(layer "F.Cu")
-		(net "HEATER_A")
-		(uuid "d6acc49a-55ad-4467-ae64-a91a2b65c371")
-	)
-	(segment
 		(start 116.25 112.75)
 		(end 119.410459 109.589541)
 		(width 2)
 		(layer "F.Cu")
 		(net "HEATER_A")
 		(uuid "e1a486e8-98d6-4c37-b92f-3cc9fef0ba8f")
-	)
-	(segment
-		(start 106.9975 135.5725)
-		(end 131.1275 135.5725)
-		(width 2)
-		(layer "F.Cu")
-		(net "HEATER_A")
-		(uuid "e597a149-56e5-41cd-add5-80f9d0f96e47")
 	)
 	(segment
 		(start 64.290349 105)
@@ -13154,20 +14779,28 @@
 		(uuid "e9f0bb0b-50d6-401d-85bb-0b322da8a0d3")
 	)
 	(segment
-		(start 100.965 125.035)
-		(end 100.965 129.54)
-		(width 2)
-		(layer "F.Cu")
-		(net "HEATER_A")
-		(uuid "f5c3124e-e4fc-4b3f-87c8-22ebc166d8f2")
-	)
-	(segment
 		(start 233.347976 105.090945)
 		(end 238 109.742969)
 		(width 2)
 		(layer "F.Cu")
 		(net "HEATER_A")
 		(uuid "fc0f809a-d273-4292-9ae1-9354deb62c33")
+	)
+	(segment
+		(start 161.86208 126.13792)
+		(end 165.022537 122.977463)
+		(width 2)
+		(layer "F.Cu")
+		(net "HEATER_A")
+		(uuid "fc33c5f8-1066-4e18-a4d8-c8a3a297123c")
+	)
+	(segment
+		(start 101 125)
+		(end 100.965 125.035)
+		(width 2)
+		(layer "F.Cu")
+		(net "HEATER_A")
+		(uuid "ff7504be-20bd-42ec-9183-8062ae3395bb")
 	)
 	(via
 		(at 101 123.656854)
@@ -13176,22 +14809,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "HEATER_A")
 		(uuid "1ca2659e-71e5-40f4-a3ed-19c774269566")
-	)
-	(segment
-		(start 142.25 125.75)
-		(end 152.044721 125.75)
-		(width 2)
-		(layer "B.Cu")
-		(net "HEATER_A")
-		(uuid "2e9fc18a-3c7f-4279-8e38-63f5bffe927f")
-	)
-	(segment
-		(start 154.068912 127.774191)
-		(end 157.688445 127.774191)
-		(width 2)
-		(layer "B.Cu")
-		(net "HEATER_A")
-		(uuid "3734ee11-0720-4b2f-89bc-fd455868fbb2")
 	)
 	(segment
 		(start 100.965 123.825)
@@ -13210,36 +14827,36 @@
 		(uuid "6203e049-cbe0-469d-b589-d6b20ef8e34c")
 	)
 	(segment
+		(start 157.326368 129.5)
+		(end 160.688448 126.13792)
+		(width 2)
+		(layer "B.Cu")
+		(net "HEATER_A")
+		(uuid "66d769f3-bfba-4f3d-99f9-bacaca442758")
+	)
+	(segment
+		(start 135.75 132.25)
+		(end 138.5 129.5)
+		(width 2)
+		(layer "B.Cu")
+		(net "HEATER_A")
+		(uuid "7c495e1d-71a8-4b82-8995-4965e4715174")
+	)
+	(segment
+		(start 138.5 129.5)
+		(end 157.326368 129.5)
+		(width 2)
+		(layer "B.Cu")
+		(net "HEATER_A")
+		(uuid "8c2b7c17-b370-4ec1-b6c2-a1e293560f95")
+	)
+	(segment
 		(start 115.923105 112.75)
 		(end 115.8875 112.7125)
 		(width 2)
 		(layer "B.Cu")
 		(net "HEATER_A")
 		(uuid "958049ba-a4ec-4823-aff7-dd3e22bab70f")
-	)
-	(segment
-		(start 157.688445 127.774191)
-		(end 160.688448 124.774188)
-		(width 2)
-		(layer "B.Cu")
-		(net "HEATER_A")
-		(uuid "bb17d299-e4ed-4bf0-934c-ac6daa37145c")
-	)
-	(segment
-		(start 152.044721 125.75)
-		(end 154.068912 127.774191)
-		(width 2)
-		(layer "B.Cu")
-		(net "HEATER_A")
-		(uuid "c3b9e922-85b7-4111-9faa-5a498771d47d")
-	)
-	(segment
-		(start 135.75 132.25)
-		(end 142.25 125.75)
-		(width 2)
-		(layer "B.Cu")
-		(net "HEATER_A")
-		(uuid "c939b5f7-5be6-45ce-b2aa-c4c6071ee8df")
 	)
 	(segment
 		(start 118.83 131)
@@ -13410,12 +15027,28 @@
 		(uuid "f178c90d-30f7-4d9c-8e42-cf4abe45fbc2")
 	)
 	(segment
-		(start 129.857499 132.08)
-		(end 141.605 120.3325)
+		(start 129.75 132.25)
+		(end 129.857499 132.08)
 		(width 2)
 		(layer "B.Cu")
 		(net "HEATER_B")
-		(uuid "11e63356-41a9-404d-8460-ba0927ae0e8f")
+		(uuid "a5cd28e7-e655-42ae-9fca-aaf3140cfb00")
+	)
+	(segment
+		(start 141.605 113.3475)
+		(end 145.4525 109.5)
+		(width 2)
+		(layer "B.Cu")
+		(net "HEATER_B")
+		(uuid "ab099f5d-c2a3-4df9-a96f-c3d693376613")
+	)
+	(segment
+		(start 145.4525 109.5)
+		(end 155.222008 109.5)
+		(width 2)
+		(layer "B.Cu")
+		(net "HEATER_B")
+		(uuid "deaab2f4-48e3-49b3-8cc1-e6502de346a1")
 	)
 	(segment
 		(start 141.605 120.3325)
@@ -13423,39 +15056,23 @@
 		(width 2)
 		(layer "B.Cu")
 		(net "HEATER_B")
-		(uuid "25e8a2e0-b38a-40d3-8468-760fc170bb45")
+		(uuid "e2c3fa81-70f8-4057-9718-6e9e08c75f9f")
 	)
 	(segment
-		(start 146.685 108.2675)
-		(end 155.2575 108.2675)
+		(start 129.857499 132.08)
+		(end 141.605 120.3325)
 		(width 2)
 		(layer "B.Cu")
 		(net "HEATER_B")
-		(uuid "2ea1f6df-5db1-484d-b183-e4380d8fc485")
+		(uuid "f297e2fb-600c-45fd-86f7-ea34ad11adb8")
 	)
 	(segment
-		(start 155.311552 108.225812)
-		(end 155.2575 108.2675)
+		(start 155.222008 109.5)
+		(end 155.311552 109.589544)
 		(width 2)
 		(layer "B.Cu")
 		(net "HEATER_B")
-		(uuid "ac8e6a44-3741-4f0c-ae67-92beb3070fbd")
-	)
-	(segment
-		(start 129.75 132.25)
-		(end 129.857499 132.08)
-		(width 2)
-		(layer "B.Cu")
-		(net "HEATER_B")
-		(uuid "fab438e8-1a6e-41ba-aecc-1aaed3505b4b")
-	)
-	(segment
-		(start 141.605 113.3475)
-		(end 146.685 108.2675)
-		(width 2)
-		(layer "B.Cu")
-		(net "HEATER_B")
-		(uuid "fc75de54-6cb8-41d8-ba41-4c25a54e7cef")
+		(uuid "f91fe8b8-d3de-4d42-a5ce-58c0ab570c94")
 	)
 	(segment
 		(start 200.17 88.5)
@@ -13730,12 +15347,28 @@
 		(uuid "1d115a3a-ceac-4bb5-9991-e1a15153c549")
 	)
 	(segment
-		(start 166.0525 110.372217)
-		(end 165.038448 111.386269)
+		(start 163 96.83)
+		(end 163.195 96.8375)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/CCS_G")
-		(uuid "1fb71713-ed30-4c0f-a0c2-46983b6ce430")
+		(uuid "25157bad-1216-4d7e-9000-8a4ce0c7f8c7")
+	)
+	(segment
+		(start 166.0525 111.735949)
+		(end 165.038448 112.750001)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/CCS_G")
+		(uuid "274c92ec-040a-4273-8ab4-781b101790ea")
+	)
+	(segment
+		(start 163.195 96.8375)
+		(end 166.0525 99.695)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/CCS_G")
+		(uuid "6b7131e9-c0c0-4740-b444-f90bdca6b42d")
 	)
 	(segment
 		(start 162.8775 96.8375)
@@ -13754,28 +15387,12 @@
 		(uuid "afb9ad1f-7ea9-4cfc-a8f9-385083fd189e")
 	)
 	(segment
-		(start 163 96.83)
-		(end 163.195 96.8375)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/CCS_G")
-		(uuid "c2e4996c-13b7-4a6c-9de7-aab92952409f")
-	)
-	(segment
-		(start 163.195 96.8375)
-		(end 166.0525 99.695)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/CCS_G")
-		(uuid "d728c93d-4396-4d36-ac53-cbc74ba6356a")
-	)
-	(segment
 		(start 166.0525 99.695)
-		(end 166.0525 110.372217)
+		(end 166.0525 111.735949)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/CCS_G")
-		(uuid "dbe3ef30-8b37-4b8d-813d-69f56cc3a9a3")
+		(uuid "f50d84da-9723-40bc-a8bb-8abc2c9555cf")
 	)
 	(segment
 		(start 202.75 67.75)
@@ -13890,6 +15507,14 @@
 		(uuid "b867908c-647e-4dd1-90f4-442d91f115b8")
 	)
 	(segment
+		(start 156.75 124.699476)
+		(end 155.311553 126.137923)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/V1_K")
+		(uuid "10cece6a-f117-462c-b11f-894fbd9f23bf")
+	)
+	(segment
 		(start 171.5 84.25)
 		(end 171.45 84.455)
 		(width 0.5)
@@ -13914,12 +15539,12 @@
 		(uuid "3069182d-3b48-4c18-88c0-b5a543683208")
 	)
 	(segment
-		(start 160.4125 92)
-		(end 155.25 92)
+		(start 155.25 92)
+		(end 151.5 95.75)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/V1_K")
-		(uuid "34041ce6-7180-4a5c-93c9-18964bc1ea77")
+		(uuid "3c9d6613-5d58-48cc-9873-72982ba6a56b")
 	)
 	(segment
 		(start 171.5 84.25)
@@ -13930,6 +15555,22 @@
 		(uuid "4874f97c-2c71-4eaa-a9cc-f464ccf4c92d")
 	)
 	(segment
+		(start 160.4125 92)
+		(end 155.25 92)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/V1_K")
+		(uuid "55a95e2a-e0c3-4081-ae16-27f2f3f66b93")
+	)
+	(segment
+		(start 168.275 84.1375)
+		(end 160.4125 92)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "/V1_K")
+		(uuid "6d6abda0-368b-4750-afb4-3435f76e8ce8")
+	)
+	(segment
 		(start 175.26 89.2175)
 		(end 175.26 88.265)
 		(width 0.5)
@@ -13938,12 +15579,12 @@
 		(uuid "71cc95c2-2971-44be-b9fa-7e3c909edfaf")
 	)
 	(segment
-		(start 151.5 109.004)
-		(end 156.2 113.704)
+		(start 151.5 95.75)
+		(end 151.5 109.5)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/V1_K")
-		(uuid "7d6c4d01-f97a-4776-aafb-f56f89c95e70")
+		(uuid "7b106eff-76f2-418a-b351-383f052f0baa")
 	)
 	(segment
 		(start 175.5 89.33)
@@ -13954,36 +15595,20 @@
 		(uuid "933d5821-a3fe-45ab-aa73-d3522bdf6257")
 	)
 	(segment
-		(start 156.2 113.704)
-		(end 156.2 123.886)
+		(start 156.75 114.75)
+		(end 156.75 124.699476)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/V1_K")
-		(uuid "a2204e6a-b376-41d3-8590-a1f0fe443dff")
+		(uuid "b0dabf25-cdf7-4e0e-894b-81f2509b3290")
 	)
 	(segment
-		(start 151.5 95.75)
-		(end 151.5 109.004)
+		(start 151.5 109.5)
+		(end 156.75 114.75)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/V1_K")
-		(uuid "c6e5f470-04c8-4701-9dcc-22bea83605d5")
-	)
-	(segment
-		(start 168.275 84.1375)
-		(end 160.4125 92)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/V1_K")
-		(uuid "c9ad36b1-92c3-409b-8c9c-e864e889de2b")
-	)
-	(segment
-		(start 156.2 123.886)
-		(end 155.311553 124.774191)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/V1_K")
-		(uuid "d1555ea3-a19a-4431-bf71-b9ee66993620")
+		(uuid "c331d77d-ce99-4435-b6e4-9c30f02f9fa7")
 	)
 	(segment
 		(start 171.45 84.1375)
@@ -14000,14 +15625,6 @@
 		(layer "F.Cu")
 		(net "/V1_K")
 		(uuid "eedf5613-9cae-43ff-a14d-f2910c4ec470")
-	)
-	(segment
-		(start 155.25 92)
-		(end 151.5 95.75)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/V1_K")
-		(uuid "f61d505f-98f2-42ad-b05c-9c8bc0f56602")
 	)
 	(segment
 		(start 137.1 60.25)
@@ -14106,12 +15723,12 @@
 		(uuid "e3032794-601b-4927-a7fa-ee0704e37446")
 	)
 	(segment
-		(start 155.25 98.5)
-		(end 160.688447 103.938447)
+		(start 160.688447 103.938447)
+		(end 160.688447 109.589541)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(V1A-K)")
-		(uuid "3ee388d1-01e7-416a-983b-96b731e78202")
+		(uuid "350617ba-6c78-4c93-8f58-dd232634ad30")
 	)
 	(segment
 		(start 155.25 96.75)
@@ -14119,15 +15736,15 @@
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(V1A-K)")
-		(uuid "6e6ed549-b317-40a2-882a-792bd25e7cf2")
+		(uuid "4bd20307-ad63-4cf5-90bd-c7cd69de3b1a")
 	)
 	(segment
-		(start 160.688447 103.938447)
-		(end 160.688447 108.225809)
+		(start 155.25 98.5)
+		(end 160.688447 103.938447)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Net-(V1A-K)")
-		(uuid "918310eb-eeae-48d4-a8bc-7eb128d39b79")
+		(uuid "d03951e5-15fc-4d1e-b91a-db9f4d2585e9")
 	)
 	(segment
 		(start 173.92 133.75)
@@ -14138,14 +15755,6 @@
 		(uuid "00db8b3a-2ba9-461d-b0c4-39834b6771fe")
 	)
 	(segment
-		(start 168.16 132.5)
-		(end 173.67 132.5)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/IN_C")
-		(uuid "392b0554-9cf1-4977-81b7-b48778c9dcd8")
-	)
-	(segment
 		(start 173.92 132.75)
 		(end 173.92 130.58)
 		(width 0.5)
@@ -14154,12 +15763,12 @@
 		(uuid "5b3f1b3b-abd8-479c-8f27-70fd5be7df09")
 	)
 	(segment
-		(start 173.67 132.5)
-		(end 173.92 132.75)
+		(start 169.58 131.75)
+		(end 173.92 131.75)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/IN_C")
-		(uuid "938caf9b-4245-431f-9fd6-cdba620d5bb3")
+		(uuid "6267d8a3-341c-4b4d-be3e-cbab3d7a040d")
 	)
 	(segment
 		(start 173.92 130.58)
@@ -14266,36 +15875,28 @@
 		(uuid "d1cb1c90-21dd-4047-93db-77911fe0103e")
 	)
 	(segment
-		(start 151.13 125.73)
-		(end 157.7975 132.3975)
+		(start 150.961552 125.986624)
+		(end 156.724928 131.75)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/V1_G")
-		(uuid "2ab884b6-049e-4acf-ad22-6627db13bd5f")
+		(uuid "06096aed-a154-4e23-b761-5e77c315cdf9")
 	)
 	(segment
-		(start 151.13 121.6025)
-		(end 151.13 125.73)
+		(start 156.724928 131.75)
+		(end 159.42 131.75)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/V1_G")
-		(uuid "a7cef0b2-d08d-407a-b7e8-27e44ea1009a")
+		(uuid "6f27240a-7637-47d9-9a5b-21dc3f6c2725")
 	)
 	(segment
-		(start 158 132.5)
-		(end 157.7975 132.3975)
+		(start 150.961552 122.977463)
+		(end 150.961552 125.986624)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "/V1_G")
-		(uuid "b2f23634-a9ba-4f70-bbb6-20202a9b4edb")
-	)
-	(segment
-		(start 150.961552 121.613731)
-		(end 151.13 121.6025)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "/V1_G")
-		(uuid "ff32dde2-6add-4fa0-b4d7-bf6c8ce5053e")
+		(uuid "9a100279-54da-45c3-bafa-9ddf907d8f4a")
 	)
 	(zone
 		(layers "F.Cu" "B.Cu")

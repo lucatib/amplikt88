@@ -33,7 +33,7 @@ The [output/feedback evidence note](research/amplikt88-innovation/output-feedbac
 | Second LTP grid | R10 1.8M supplies DC from the first grid; C16 2.2uF bypasses to ground | DC tracking and AC reference have a long settling time |
 | KT88 drive | C7/C8 2.2uF/630V, R11/R12 200k, R13/R14 5k | Driver loading, grid-current onset and coupling-capacitor recovery must be evaluated together |
 | Output | Two KT88, fixed bias, 4k plate-to-plate transformer, 40% UL taps, R17/R18 470 ohm screen stoppers | Screen current and actual transformer behaviour matter at high output |
-| Bias | Individual 10k pots, R15/R16 27k, R27/R28 220k wiper-return resistors; 1 ohm cathode sense resistors | Wiper-contact protection exists; complete bias-supply-loss protection does not follow from it |
+| Bias | Individual 10k pots, R15/R16 15k, R27/R28 220k wiper-return resistors; 1 ohm cathode sense resistors | Wiper-contact protection exists; complete bias-supply-loss protection does not follow from it |
 | Feedback | R9 180k parallel C6 12pF, secondary to V1 cathode | Retain this as the baseline, not older settings in narrative history |
 | HF compensation | C15 330pF in series with R26 10k across V2 anodes | Values verified in the current schematic |
 | HT | 330V/500mA AC winding, bridge, C1/C2 100uF/550V, L1 5H/300mA | Capacitor-input winding current is not equal to DC load current |
@@ -161,7 +161,7 @@ The cathodyne must see balanced loads. Additional coupling networks or direct-co
 
 The 1 ohm resistors measure **cathode current**, including screen current. Thus 60mV means 60mA cathode current, not 60mA anode current. `450V * 60mA = 27W` is an approximate upper estimate for idle anode dissipation before subtracting screen current and voltage drops. The KT88 model explicitly understates screen-current growth at low anode voltage, so it cannot certify screen dissipation during clipping.
 
-Check the complete DC grid-return resistance, including the 5k stopper and the bias network's Thevenin resistance. With an ideal bias rail, the normal worst-case pot resistance is approximately `(10k || 27k) || 220k = 7.06k`, making the nominal total about **212k**, not 200k. This is close to the 220k fixed-bias limit listed for the lower-dissipation condition in the local KT88 sheets. Tolerances, dissipation conditions and the actual fitted valve's sheet matter; a 5% 200k part consumes much of the margin. The wiper-failure path is a different circuit state and must be tested for cutoff, not assumed to retain the same resistance limit.
+Check the complete DC grid-return resistance, including the 5k stopper and the bias network's Thevenin resistance. With an ideal bias rail, the normal worst-case pot resistance is approximately `(10k || 15k) || 220k = 5.84k`, making the nominal total about **211k**, not 200k. This is close to the 220k fixed-bias limit listed for the lower-dissipation condition in the local KT88 sheets. Tolerances, dissipation conditions and the actual fitted valve's sheet matter; a 5% 200k part consumes much of the margin. The wiper-failure path is a different circuit state and must be tested for cutoff, not assumed to retain the same resistance limit.
 
 `R11*C7 = 0.44s` and `R10*C16 = 3.96s` are useful simplified recovery scales, not complete time-domain predictions. Compare clipping bursts and recovery as well as steady sine THD. Lower grid-return resistances would increase driver loading; this connects directly to Option C or dual output buffers.
 

@@ -59,7 +59,7 @@ This agrees with the simulation's 60 W at 1 % and 75 W at 5 %.
 
 **Fixed bias.** The grids are held at a negative voltage from the bias supply through R11 and R12. Fixed bias gives more power and better regulation than cathode bias, but it needs two things:
 
-- per-valve adjustment, done here with RV1 and RV2 and the 1 ohm sense resistors;
+- per-valve adjustment, done here with RV1 and RV2 and the 1 ohm sense resistors. Each trimmer sits between the bias rail and R15/R16 (15k) to ground, so it spans the rail down to 0.6 times the rail: about −40 to −67 V at nominal mains, −36 to −60 V at −10 % and −44 to −74 V at +10 %. The KT88 model needs −47, −55 and −63 V for 60 mA in those three cases (B+ 405, 450, 495 V), which leaves 11 to 15 V of adjustment on each side for valve spread. With the earlier 27k the hot end stopped at −47 V at low mains, short of what a hotter-than-typical valve needs;
 - a fail-safe, here R27 and R28, so a broken trimmer wiper cannot let a valve run away.
 
 The grid resistor limit in the data sheet exists because of reverse grid current. As a valve warms, gas and grid emission push a small current out of the grid. Through a large grid resistor, that current lifts the bias, which raises the anode current, which heats the valve further.

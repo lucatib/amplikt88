@@ -2,7 +2,7 @@
 """Half-wave (as drawn: D5) vs full bridge on the 60 V bias winding.
 
 Same model as bias_supply_study.py: winding as a sine with the calibrated 28.3 ohm
-series resistance, C13 100u, R23 2.7k, C14 100u. Loads: 3.53 mA on VBIAS_NEG (the
+series resistance, C13 100u, R23 2.7k, C14 100u. Loads: 5.9 mA on VBIAS_NEG (the
 trimmer strings) and, for the tail sink, 2.4 mA more drawn from the raw node (C13)
 through R34 2.2k / C19 100u as on the power sheet. Reports the KT88 bias rail,
 BIAS_CCS, ripple at each node, the raw node's source resistance, and the winding's
@@ -80,8 +80,8 @@ def main():
     for kind in ['half', 'bridge']:
         res[kind] = {}
         for vac in [54., 60., 66.]:
-            a = ngspice(circuit(kind, vac, 3.53e-3, 2.4e-3), work)
-            b = ngspice(circuit(kind, vac, 3.53e-3, 4.4e-3), work)   # +2 mA on the raw node
+            a = ngspice(circuit(kind, vac, 5.9e-3, 2.4e-3), work)
+            b = ngspice(circuit(kind, vac, 5.9e-3, 4.4e-3), work)   # +2 mA on the raw node
             a['raw_source_ohm'] = (b['vraw']-a['vraw'])/2e-3
             res[kind][f'{vac:.0f}'] = a
     for f in Path(work).iterdir():
